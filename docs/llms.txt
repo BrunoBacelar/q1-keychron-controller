@@ -1,0 +1,5 @@
+# Q1 Keychron Controller
+
+Free macOS 26+ menu bar controller for Keychron Q1 Pro on Apple Silicon. Version 1.3.2. Lighting, 22 effects, profiles, day/night schedules and battery readings when supported. Portuguese application UI; website in Portuguese, English and Spanish. Bluetooth control and software OS switching require compatible firmware and are not guaranteed on stock firmware. No firmware is distributed or flashed by the app. Locally signed, not Apple notarized. Source: https://github.com/BrunoBacelar/q1-keychron-controller
+Download: https://github.com/BrunoBacelar/q1-keychron-controller/releases/download/v1.3.2/Q1-Keychron-Controller-1.3.2-macos-arm64.zip
+Independent project, not affiliated with Keychron. No claim of support for all Q1 models.

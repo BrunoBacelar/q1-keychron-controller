@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://brunobacelar.github.io/q1-keychron-controller/sitemap.xml
