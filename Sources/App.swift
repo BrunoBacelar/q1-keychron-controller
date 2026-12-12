@@ -25,14 +25,14 @@ final class GlassPanel: NSPanel {
             button.image?.isTemplate = true
             button.imagePosition = .imageLeading
             button.font = .monospacedDigitSystemFont(ofSize: 12, weight: .medium)
-            button.toolTip = "Q1 Keychron Controller — luz e modo do teclado"
-            button.setAccessibilityLabel("Q1 Keychron Controller — luz e modo do teclado")
+            button.toolTip = tr("Q1 Keychron Controller — luz e modo do teclado")
+            button.setAccessibilityLabel(tr("Q1 Keychron Controller — luz e modo do teclado"))
             button.target = self; button.action = #selector(togglePanel)
         }
         batterySubscription = model.$battery.combineLatest(model.$connected, model.$telemetryDelayed)
             .map { reading, online, delayed -> MenuBatteryPresentation in
                 let value = online ? reading.percent.map { "\($0)%" } ?? "—" : "—"
-                return MenuBatteryPresentation(title: " " + value, tooltip: "Q1 Keychron Controller · Bateria: " + value + (delayed ? " · Última leitura; atualização pendente" : ""), accessibility: "Q1 Keychron Controller — bateria " + value)
+                return MenuBatteryPresentation(title: " " + value, tooltip: tr("Q1 Keychron Controller · Bateria: " + value) + (delayed ? " · " + tr("A guardar…") : ""), accessibility: tr("Q1 Keychron Controller — bateria " + value))
             }
             .removeDuplicates()
             .receive(on: RunLoop.main)

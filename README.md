@@ -1,6 +1,6 @@
 # Q1 Keychron Controller
 
-A free macOS menu bar controller for the **Keychron Q1 Pro**: lighting, profiles, battery status and compatible keyboard modes. Version **1.3.2**, for **macOS 26+ on Apple Silicon**. The app interface is currently Portuguese.
+A free macOS menu bar controller for the **Keychron Q1 Pro**: lighting, profiles, battery status and compatible keyboard modes. Version **1.3.3**, for **macOS 26+ on Apple Silicon**. The app interface supports English, Portuguese and Spanish, with English as the default. Change it in Automations → Language.
 
 [Website](https://brunobacelar.github.io/q1-keychron-controller/) · [Latest release](https://github.com/BrunoBacelar/q1-keychron-controller/releases/latest)
 
@@ -27,7 +27,7 @@ zsh build-app.sh
 
 This produces `dist/Q1 Keychron Controller.app`. Xcode and Swift are required. The bundle identifier and internal executable identifier remain stable so an upgrade can retain preferences. The new public name is **Q1 Keychron Controller**.
 
-Version 1.3.2 changes the public branding from the previous 1.3.1 build. The renamed build passed signature verification and isolated profile-model tests. A full test across other keyboards and firmware versions has not been completed.
+Version 1.3.3 changes the public branding from the previous 1.3.1 build. The renamed build passed signature verification and isolated profile-model tests. A full test across other keyboards and firmware versions has not been completed.
 
 Source code, website and releases are public. No open-source licence has been granted by publishing the source; copyright remains with its author unless a licence is added explicitly. No private preferences, hardware logs or firmware images are included in this repository.
 

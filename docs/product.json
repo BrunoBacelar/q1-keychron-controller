@@ -1,0 +1,41 @@
+{
+  "name": "Q1 Keychron Controller",
+  "version": "1.3.3",
+  "website": "https://brunobacelar.github.io/q1-keychron-controller/",
+  "source": "https://github.com/BrunoBacelar/q1-keychron-controller",
+  "download": "https://github.com/BrunoBacelar/q1-keychron-controller/releases/download/v1.3.3/Q1-Keychron-Controller-1.3.3-macos-arm64.zip",
+  "price": 0,
+  "currency": "EUR",
+  "platform": "macOS 26+",
+  "architecture": "Apple Silicon arm64",
+  "supported_keyboard": "Keychron Q1 Pro",
+  "application_languages": [
+    "en",
+    "pt-PT",
+    "es"
+  ],
+  "website_languages": [
+    "en",
+    "pt-PT",
+    "es"
+  ],
+  "features": [
+    "22 lighting effects",
+    "brightness, hue, saturation and speed",
+    "saved lighting profiles",
+    "day/night schedules",
+    "battery readings and low-battery notifications when supported",
+    "optional launch at login"
+  ],
+  "limitations": [
+    "Other Q1 variants are not qualified",
+    "Bluetooth control and Mac/Windows switching require compatible firmware",
+    "No firmware is installed or distributed",
+    "Locally signed; not Apple notarized"
+  ],
+  "privacy": {
+    "typed_text_recorded": false,
+    "controls": "local"
+  },
+  "updated": "2026-12-12"
+}

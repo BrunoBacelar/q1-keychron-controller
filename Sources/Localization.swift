@@ -1,0 +1,160 @@
+import Foundation
+
+// Presentation only: persisted profiles, protocol messages and identifiers are unchanged.
+enum Q1Strings {
+    static let translations: [String: [String]] = [
+        "Modo": ["Mode", "Modo"],
+        "Iluminação": ["Lighting", "Iluminación"],
+        "Efeito": ["Effect", "Efecto"],
+        "Brilho": ["Brightness", "Brillo"],
+        "Cor": ["Colour", "Color"],
+        "Tonalidade": ["Hue", "Tono"],
+        "Escolher cor": ["Choose colour", "Elegir color"],
+        "Saturação": ["Saturation", "Saturación"],
+        "Velocidade": ["Speed", "Velocidad"],
+        "Este efeito usa as suas próprias cores.": ["This effect uses its own colours.", "Este efecto usa sus propios colores."],
+        "Bluetooth ativo": ["Bluetooth active", "Bluetooth activo"],
+        "Usar USB": ["Use USB", "Usar USB"],
+        "Bluetooth disponível": ["Bluetooth available", "Bluetooth disponible"],
+        "Ligar Bluetooth": ["Connect Bluetooth", "Conectar Bluetooth"],
+        "Liga o teclado por cabo para preparar o controlo Bluetooth.": ["Connect by cable to prepare Bluetooth control.", "Conecta por cable para preparar el control Bluetooth."],
+        "Autoriza Q1 Keychron Controller em Monitorização de Entrada para retomar a ligação Bluetooth escolhida.": ["Allow Q1 Keychron Controller in Input Monitoring to resume Bluetooth.", "Permite Q1 Keychron Controller en Monitorización de Entrada para reanudar Bluetooth."],
+        "Definições": ["Settings", "Ajustes"],
+        "Automatizações": ["Automations", "Automatizaciones"],
+        "Abrir ao iniciar sessão": ["Launch at login", "Abrir al iniciar sesión"],
+        "Abrir": ["Open", "Abrir"],
+        "Atualizar definições do teclado": ["Refresh keyboard settings", "Actualizar ajustes del teclado"],
+        "Atualizar": ["Refresh", "Actualizar"],
+        "Sair do Q1 Keychron Controller": ["Quit Q1 Keychron Controller", "Salir de Q1 Keychron Controller"],
+        "Sair": ["Quit", "Salir"],
+        "Mudar nome do perfil": ["Rename profile", "Renombrar perfil"],
+        "Nome": ["Name", "Nombre"],
+        "Cancelar": ["Cancel", "Cancelar"],
+        "Guardar": ["Save", "Guardar"],
+        "Selecionado": ["Selected", "Seleccionado"],
+        "OS TEUS PERFIS": ["YOUR PROFILES", "TUS PERFILES"],
+        "Cancelar novo perfil": ["Cancel new profile", "Cancelar nuevo perfil"],
+        "Novo perfil": ["New profile", "Nuevo perfil"],
+        "Nome do perfil": ["Profile name", "Nombre del perfil"],
+        "Guarda uma combinação de luz para a teres sempre à mão.": ["Save a lighting combination for quick access.", "Guarda una combinación de iluminación para acceder rápidamente."],
+        "Atualizar com a luz atual": ["Update with current lighting", "Actualizar con la iluminación actual"],
+        "Mudar nome…": ["Rename…", "Renombrar…"],
+        "Eliminar": ["Delete", "Eliminar"],
+        "Reconexão automática": ["Auto reconnect", "Reconexión automática"],
+        "Retoma a última ligação ao abrir a app e ao acordar o Mac.": ["Resume the last connection at launch and when the Mac wakes.", "Reanuda la última conexión al abrir la app y al despertar el Mac."],
+        "A comunicação foi interrompida. A app voltará a tentar automaticamente; usa Atualizar para tentar já.": ["Communication was interrupted. The app will retry; use Refresh to try now.", "La comunicación se interrumpió. La app volverá a intentarlo; usa Actualizar para intentarlo ahora."],
+        "Avisos de bateria aos 20% e 10%": ["Battery alerts at 20% and 10%", "Avisos de batería al 20% y 10%"],
+        "Testar aviso": ["Test notification", "Probar aviso"],
+        "Perfis por horário": ["Scheduled profiles", "Perfiles programados"],
+        "Durante o dia": ["Daytime", "Durante el día"],
+        "À noite": ["Nighttime", "Por la noche"],
+        "Hora local do Mac": ["Mac local time", "Hora local del Mac"],
+        "Guardar horários": ["Save schedule", "Guardar horarios"],
+        "Uma alteração manual mantém-se até à próxima mudança de horário.": ["Manual changes last until the next scheduled switch.", "Los cambios manuales se mantienen hasta el siguiente horario."],
+        "Perfil": ["Profile", "Perfil"],
+        "Escolher perfil…": ["Choose profile…", "Elegir perfil…"],
+        "A procurar o teclado…": ["Looking for keyboard…", "Buscando teclado…"],
+        "A ligar ao teclado…": ["Connecting to keyboard…", "Conectando al teclado…"],
+        "Bluetooth · leitura pendente": ["Bluetooth · reading pending", "Bluetooth · lectura pendiente"],
+        "A aplicar…": ["Applying…", "Aplicando…"],
+        "A guardar…": ["Saving…", "Guardando…"],
+        "Bluetooth por autorizar": ["Bluetooth permission needed", "Bluetooth necesita autorización"],
+        "Sem ligação ao teclado": ["Keyboard disconnected", "Teclado desconectado"],
+        "As alterações ficam guardadas no teclado.": ["Changes are saved on the keyboard.", "Los cambios se guardan en el teclado."],
+        "O teclado não confirmou a operação. A ligação mantém-se; vou tentar atualizar novamente.": ["No confirmation from the keyboard. Still connected; refreshing again shortly.", "El teclado no confirmó la operación. Sigue conectado; se actualizará de nuevo."],
+        "À espera de uma medição real da bateria.": ["Waiting for a battery reading.", "Esperando una lectura de batería."],
+        "Nas definições, adiciona Q1 Keychron Controller à Monitorização de Entrada para retomar a ligação que escolheste.": ["Add Q1 Keychron Controller to Input Monitoring in Settings to resume your connection.", "Añade Q1 Keychron Controller a Monitorización de Entrada en Ajustes para reanudar tu conexión."],
+        "Guardado no teclado.": ["Saved on keyboard.", "Guardado en el teclado."],
+        "Ativa as notificações da Q1 Keychron Controller nas Definições do Sistema.": ["Enable Q1 Keychron Controller notifications in System Settings.", "Activa las notificaciones de Q1 Keychron Controller en Ajustes del Sistema."],
+        "Não foi possível apresentar o aviso de bateria.": ["Could not show the battery notification.", "No se pudo mostrar el aviso de batería."],
+        "Autoriza as notificações nas Definições do Sistema.": ["Allow notifications in System Settings.", "Permite las notificaciones en Ajustes del Sistema."],
+        "Aviso de teste apresentado.": ["Test notification displayed.", "Aviso de prueba mostrado."],
+        "Aviso enviado. Confirma as definições de notificações e de Concentração.": ["Notification sent. Check notification and Focus settings.", "Aviso enviado. Revisa los ajustes de notificaciones y Concentración."],
+        "Não foi possível enviar o aviso de teste.": ["Could not send the test notification.", "No se pudo enviar el aviso de prueba."],
+        "Escolhe dois horários diferentes e os respetivos perfis.": ["Choose two different times and their profiles.", "Elige dos horarios diferentes y sus perfiles."],
+        "Horários guardados.": ["Schedule saved.", "Horarios guardados."],
+        "Horários desligados.": ["Schedule disabled.", "Horarios desactivados."],
+        "Escolhe novamente o perfil que foi removido.": ["Choose a replacement for the removed profile.", "Elige un reemplazo para el perfil eliminado."],
+        "Autoriza a app nos Itens de início de sessão.": ["Allow the app in Login Items.", "Permite la app en Ítems de inicio."],
+        "Não foi possível ler os perfis guardados. Os dados originais foram conservados.": ["Could not read saved profiles. The original data was preserved.", "No se pudieron leer los perfiles guardados. Los datos originales se conservaron."],
+        "Cor fixa": ["Solid colour", "Color fijo"],
+        "Respiração": ["Breathing", "Respiración"],
+        "Espiral luminosa": ["Light spiral", "Espiral luminosa"],
+        "Ciclo de cores": ["Colour cycle", "Ciclo de colores"],
+        "Onda horizontal": ["Horizontal wave", "Onda horizontal"],
+        "Onda vertical": ["Vertical wave", "Onda vertical"],
+        "Chevron arco-íris": ["Rainbow chevron", "Chevron arcoíris"],
+        "Do centro para fora": ["Outwards from centre", "Desde el centro"],
+        "Ondas duplas": ["Dual waves", "Ondas dobles"],
+        "Moinho de cores": ["Colour pinwheel", "Molino de colores"],
+        "Espiral de cores": ["Colour spiral", "Espiral de colores"],
+        "Farol duplo": ["Dual beacon", "Faro doble"],
+        "Farol arco-íris": ["Rainbow beacon", "Faro arcoíris"],
+        "Gotas coloridas": ["Colour drops", "Gotas de colores"],
+        "Chuva de píxeis": ["Pixel rain", "Lluvia de píxeles"],
+        "Mapa de calor": ["Heat map", "Mapa de calor"],
+        "Chuva digital": ["Digital rain", "Lluvia digital"],
+        "Reação ao toque": ["Reactive touch", "Reacción al toque"],
+        "Reação ampla": ["Wide reactive", "Reacción amplia"],
+        "Reação em rede": ["Reactive network", "Reacción en red"],
+        "Splash de cor": ["Colour splash", "Splash de color"],
+        "Iluminação desligada": ["Lighting off", "Iluminación apagada"],
+        "Liga o Q1 Pro por USB ou Bluetooth.": ["Connect Q1 Pro over USB or Bluetooth.", "Conecta el Q1 Pro por USB o Bluetooth."],
+        "O teclado não respondeu. Confirma a ligação e larga as teclas antes de tentar novamente.": ["Keyboard did not respond. Check the connection and release the keys before retrying.", "El teclado no respondió. Comprueba la conexión y suelta las teclas antes de reintentar."],
+        "A resposta do teclado não é compatível com esta app.": ["The keyboard response is not compatible with this app.", "La respuesta del teclado no es compatible con esta app."],
+        "O firmware não disponibiliza a seleção de sistema pela app.": ["The firmware does not support system mode selection from the app.", "El firmware no permite seleccionar el sistema desde la app."],
+        "Autoriza Q1 Keychron Controller em Monitorização de Entrada para comunicar por Bluetooth.": ["Allow Q1 Keychron Controller in Input Monitoring for Bluetooth communication.", "Permite Q1 Keychron Controller en Monitorización de Entrada para comunicar por Bluetooth."],
+        "O ecrã está em repouso. A ligação será retomada quando o Mac acordar.": ["The display is asleep. The connection resumes when the Mac wakes.", "La pantalla está en reposo. La conexión se reanudará al despertar el Mac."],
+        "A comunicação demorou demasiado e foi interrompida. Usa Atualizar para tentar novamente.": ["Communication timed out and was stopped. Use Refresh to retry.", "La comunicación tardó demasiado y se interrumpió. Usa Actualizar para reintentar."],
+        "O processo de comunicação foi encerrado. A app continua disponível; usa Atualizar para tentar novamente.": ["The communication process ended. Use Refresh to retry.", "El proceso de comunicación terminó. Usa Actualizar para reintentar."],
+        "Liga por USB ou ativa Bluetooth no painel.": ["Connect over USB or enable Bluetooth in the panel.", "Conecta por USB o activa Bluetooth en el panel."],
+        "Estas definições de iluminação não são válidas.": ["These lighting settings are not valid.", "Estos ajustes de iluminación no son válidos."],
+        "Q1 Pro: bateria muito baixa": ["Q1 Pro: battery critically low", "Q1 Pro: batería muy baja"],
+        "Q1 Pro: bateria baixa": ["Q1 Pro: low battery", "Q1 Pro: batería baja"],
+        "Q1 Keychron Controller — aviso de teste": ["Q1 Keychron Controller — test notification", "Q1 Keychron Controller — aviso de prueba"],
+        "Os avisos de bateria estão prontos. Receberás um aviso aos 20% e outro aos 10%.": ["Battery alerts are ready. You will be notified at 20% and 10%.", "Los avisos están listos. Recibirás un aviso al 20% y al 10%."],
+        "Idioma": ["Language", "Idioma"],
+        "Pré-visualização ilustrativa do efeito %@": ["Illustrative preview of %@", "Vista ilustrativa de %@"],
+        "Modo %@": ["%@ mode", "Modo %@"],
+        "Bateria: %@": ["Battery: %@", "Batería: %@"],
+        "Aplicar perfil %@": ["Apply profile %@", "Aplicar perfil %@"],
+        "Ligado por %@": ["Connected over %@", "Conectado por %@"],
+        "%@ ativo neste horário.": ["%@ active on this schedule.", "%@ activo en este horario."],
+        "%@ aplicado automaticamente.": ["%@ applied automatically.", "%@ aplicado automáticamente."],
+        "Modo %@ guardado no teclado.": ["%@ mode saved on keyboard.", "Modo %@ guardado en el teclado."],
+        "Não foi possível guardar o perfil: %@": ["Could not save profile: %@", "No se pudo guardar el perfil: %@"],
+        "Não foi possível alterar o início automático: %@": ["Could not change launch at login: %@", "No se pudo cambiar el inicio automático: %@"],
+        "Não foi possível guardar antes de sair. %@": ["Could not save before quitting. %@", "No se pudo guardar antes de salir. %@"],
+        "Não foi possível aceder ao teclado (%@). Fecha o VIA ou outra app de configuração e tenta novamente.": ["Could not access keyboard (%@). Close VIA or other configuration apps and retry.", "No se pudo acceder al teclado (%@). Cierra VIA u otras apps de configuración y reintenta."],
+        "O teclado está com %@% de bateria. Liga-o por cabo para carregar.": ["Keyboard battery is at %@%. Connect by cable to charge.", "La batería del teclado está al %@%. Conecta por cable para cargar."],
+        "%@% · Ligado à corrente": ["%@% · External power", "%@% · Conectado a corriente"],
+        "%@% · A usar bateria": ["%@% · On battery", "%@% · Usando batería"],
+        "%@ · Leitura de há %@ min": ["%@ · Reading from %@ min ago", "%@ · Lectura de hace %@ min"],
+        "Q1 Keychron Controller — luz e modo do teclado": ["Q1 Keychron Controller — keyboard lighting and mode", "Q1 Keychron Controller — iluminación y modo del teclado"],
+        "Q1 Keychron Controller · Bateria: %@": ["Q1 Keychron Controller · Battery: %@", "Q1 Keychron Controller · Batería: %@"],
+        "Q1 Keychron Controller — bateria %@": ["Q1 Keychron Controller — battery %@", "Q1 Keychron Controller — batería %@"]
+    ]
+    static let patterns: [(NSRegularExpression, [String])] = translations.filter { $0.key.contains("%@") }.sorted { $0.key.count > $1.key.count }.map { key, values in
+        let pattern = "^" + key.components(separatedBy: "%@").map(NSRegularExpression.escapedPattern(for:)).joined(separator: "(.+?)") + "$"
+        return (try! NSRegularExpression(pattern: pattern), values)
+    }
+    static func text(_ source: String, language: String) -> String {
+        guard language == "en" || language == "es" else { return source }
+        let column = language == "es" ? 1 : 0
+        if let translated = translations[source] { return translated[column] }
+        for (regex, values) in patterns {
+            let range = NSRange(source.startIndex..., in: source)
+            guard let match = regex.firstMatch(in: source, range: range) else { continue }
+            var result = values[column]
+            for i in 1..<match.numberOfRanges {
+                guard let capture = Range(match.range(at: i), in: source), let token = result.range(of: "%@") else { continue }
+                result.replaceSubrange(token, with: String(source[capture]))
+            }
+            return result
+        }
+        return source
+    }
+}
+func tr(_ source: String) -> String {
+    Q1Strings.text(source, language: UserDefaults.standard.string(forKey: "interfaceLanguage") ?? "en")
+}
